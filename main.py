@@ -23,11 +23,10 @@ tickets_db = [
     }
 ]
 
-
 class TicketRequest(BaseModel):
-    movie_name: str = Field(..., min_length=1)
-    room_code: str = Field(..., min_length=1)
-    quantity: int = Field(..., ge=1, le=10)
+    movie_name: str
+    room_code: str
+    quantity: int
 
 
 @app.get("/tickets")
